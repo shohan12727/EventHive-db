@@ -228,8 +228,8 @@ Four viva questions to be answered in English. Each answer must be between **2 a
 2. **Foreign Keys:** https://youtu.be/bQ9WHidhlyI?si=p1eAzH4HOddT0jvf
 3. **WHERE vs HAVING:** https://youtu.be/paWYHO2XaBM?si=TldsJQ-lUmjqr0tO
 4. **INNER JOIN vs LEFT JOIN:** https://youtu.be/a0HNb8i296Y?si=5GZYAqki5jJzIP69
-**Topics Covered:**
 
+**Topics Covered:**
 1. **Primary Keys** — Properties and importance in identifying rows.
 2. **Foreign Keys** — Maintaining valid relationships between tables.
 3. **WHERE vs HAVING** — Filtering individual rows and grouped results.
